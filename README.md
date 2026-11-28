@@ -45,6 +45,7 @@ To design and develop an AI-powered student assistance chatbot using different p
 **Prompt:** Respond to student questions by following these examples
 
 **Example 1**
+
  Student: "How can I improve my attendance?"
  
  Chatbot: "Attend classes regularly and keep track of your attendance percentage." 
@@ -98,11 +99,11 @@ retail chatbot.
 
 **Chatbot:** "You can prepare for your semester examination by following these tips:
 
-1. Prepare a daily study timetable.
+ 1. Prepare a daily study timetable.
 
-2.Revise important topics.
+ 2. Revise important topics.
 
-3. Practise previous question papers.
+ 3. Practise previous question papers.
 
 ### Output 2 : Practical Examination
 
@@ -125,6 +126,7 @@ retail chatbot.
 **Chatbot:** "You can check your attendance through the college student portal. Log in using your authorised account and open the attendance section. If the details are incorrect or unavailable, contact your class tutor."
 
 ### Output 4: Student Support Table
+
 | Student Issue | Information Required | Chatbot Response | Escalation |
 |---|---|---|---|
 | Attendance | Student details | Guide to attendance portal | Incorrect records |
@@ -141,15 +143,13 @@ retail chatbot.
 
 ## Analysis
 
----| Evaluation Criteria | Observation |
-|---|---|
-| Relevance | Responses match student questions. |
-| Clarity | Answers use simple language. |
-| Tone | Chatbot communicates politely. |
-| Structure | Information is organised clearly. |
-| Accuracy | Avoids unverified academic details. |
-| Personalisation | Asks for student details when needed. |
-| Escalation | Refers complex issues to college staff. |
+| Student Issue | Information Required | Chatbot Response | Escalation |
+|---|---|---|---|
+| Attendance | Student details | Guide to attendance portal | Incorrect records |
+| Exam schedule | Subject and semester | Guide to exam timetable | Missing details |
+| Assignment | Subject name | Explain submission process | Submission problems |
+| Course selection | Course details | Explain course options | Approval required |
+| Fee payment | Payment reference | Guide to payment status | Payment failure |
 
 Different prompting techniques help the student assistance chatbot perform different tasks. Role-based prompting defines its behaviour, zero-shot prompting answers direct questions, few-shot prompting follows examples, contextual prompting improves understanding, tabular prompting organises information, and step-by-step prompting provides systematic guidance.
 
