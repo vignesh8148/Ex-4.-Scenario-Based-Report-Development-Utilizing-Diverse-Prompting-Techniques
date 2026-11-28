@@ -38,32 +38,35 @@ To design and develop an AI-powered student assistance chatbot using different p
 
 **Prompt:** A student asks, "How can I prepare for my semester examination?" Provide five simple study tips.
 
-**Purpose:**Gives a direct instruction without examples.
+**Purpose:** Gives a direct instruction without examples.
 
 ### 3. Few-Shot Prompting
 
-**Prompt:** Respond to student questions by following these examples**Example 1**
+**Prompt:** Respond to student questions by following these examples
+
+**Example 1**
  Student: "How can I improve my attendance?"
  
  Chatbot: "Attend classes regularly and keep track of your attendance percentage." **Example 2**
  Student: "How can I submit my assignment?"
  
- Chatbot: "Complete your assignment and upload it through the college's authorised submission portal before the deadline."**Now respond to this
-query:**
+ Chatbot: "Complete your assignment and upload it through the college's authorised submission portal before the deadline."
  
-**Purpose:**Provides examples to guide the chatbot's response style.
+ **Now respond to this query:**
+ 
+**Purpose:** Provides examples to guide the chatbot's response style.
 
 ### 4. Contextual / Preceding-Question Prompting
 
-**Prompt:**What details should a student know before registering for a course? A student wants to select a new subject. Explain what information the chatbot should ask before guiding the student.
+**Prompt:** What details should a student know before registering for a course? A student wants to select a new subject. Explain what information the chatbot should ask before guiding the student.
 
-**Purpose:**Provides background information before the main question.
+**Purpose:** Provides background information before the main question.
 
 ### 5. Tabular Format Prompting
 
 **Prompt:** Prepare a table showing common student problems, required information, suggested chatbot responses, and when the issue should be referred to college staff.
 
-**Purpose:**Organises student information in a clear table.
+**Purpose:** Organises student information in a clear table.
 
 ### 6. Step-by-Step Task Prompting
 
@@ -78,7 +81,7 @@ query:**
 
 (5)Refer the student to the examination department if further clarification is needed.Use simple language and do not invent examination dates.
 
-**Purpose:**Divides the response into simple steps.
+**Purpose:** Divides the response into simple steps.
 
 ## Output
 
@@ -89,13 +92,13 @@ retail chatbot.
 
 **Student:** How can I prepare for my semester examination?
 
-**Chatbot:**"You can prepare for your semester examination by following these tips: 1. Prepare a daily study timetable. 2.Revise important topics. 3. Practise previous question papers.
+**Chatbot:** "You can prepare for your semester examination by following these tips: 1. Prepare a daily study timetable. 2.Revise important topics. 3. Practise previous question papers.
 
 ### Output 2 : Practical Examination
 
-**Student:**How can I prepare for my practical examination?
+**Student:** How can I prepare for my practical examination?
 
-**Chatbot:**To prepare for your practical examination, follow these steps:Practise all important experiments.
+**Chatbot:** To prepare for your practical examination, follow these steps:Practise all important experiments.
 
 1.Understand the procedure.
 
@@ -107,43 +110,18 @@ retail chatbot.
 
 ### Output 3: Attendance Enquiry
 
-**Student:**How can I check my attendance?
+**Student:** How can I check my attendance?
 
 **Chatbot:** "You can check your attendance through the college student portal. Log in using your authorised account and open the attendance section. If the details are incorrect or unavailable, contact your class tutor."
 
 ### Output 4: Student Support Table
----
-
-Customer Issue Information Chatbot's Escalation
-Required Suggested Required
-Response
-
----
-
-Product not Product name and Provide safe If the issue
-working issue basic continues
-troubleshooting  
- steps
-
-Order tracking Order ID through Guide the If the status is
-an authorised customer to the unavailable or
-channel order status page incorrect
-
-Damaged product Order details and Explain how to For replacement
-issue description contact support or refund
-and check the approval
-policy
-
-Return request Product and Explain where to If eligibility is
-purchase details find the return unclear
-policy
-
-Payment issue Transaction Suggest checking If payment is
-reference through payment and order debited but the
-an authorised status order is not
-channel confirmed
-
----
+| Student Issue | Information Required | Chatbot Response | Escalation |
+|---|---|---|---|
+| Attendance | Student details | Guide to attendance portal | Incorrect records |
+| Exam schedule | Subject and semester | Guide to exam timetable | Missing details |
+| Assignment | Subject name | Explain submission process | Submission problems |
+| Course selection | Course details | Explain course options | Approval required |
+| Fee payment | Payment reference | Guide to payment status | Payment failure |
 
 ### Output 5: Handling an Unclear Query
 
