@@ -47,7 +47,10 @@ To design and develop an AI-powered student assistance chatbot using different p
 **Example 1**
  Student: "How can I improve my attendance?"
  
- Chatbot: "Attend classes regularly and keep track of your attendance percentage." **Example 2**
+ Chatbot: "Attend classes regularly and keep track of your attendance percentage." 
+ 
+ **Example 2**
+ 
  Student: "How can I submit my assignment?"
  
  Chatbot: "Complete your assignment and upload it through the college's authorised submission portal before the deadline."
@@ -71,6 +74,7 @@ To design and develop an AI-powered student assistance chatbot using different p
 ### 6. Step-by-Step Task Prompting
 
 **Prompt:** A student asks about an upcoming examination. Organise the chatbot's response into these steps: 
+
 (1) Greet the student politely
 
 (2)Ask for the subject name
@@ -92,7 +96,13 @@ retail chatbot.
 
 **Student:** How can I prepare for my semester examination?
 
-**Chatbot:** "You can prepare for your semester examination by following these tips: 1. Prepare a daily study timetable. 2.Revise important topics. 3. Practise previous question papers.
+**Chatbot:** "You can prepare for your semester examination by following these tips:
+
+1. Prepare a daily study timetable.
+
+2.Revise important topics.
+
+3. Practise previous question papers.
 
 ### Output 2 : Practical Examination
 
@@ -123,13 +133,26 @@ retail chatbot.
 | Course selection | Course details | Explain course options | Approval required |
 | Fee payment | Payment reference | Guide to payment status | Payment failure |
 
-### Output 5: Handling an Unclear Query
+### Output 5:Handling an Unclear Query
 
-**Customer:** I need help with my order.
+**Student:** I have a problem with my studies.
 
-**Chatbot:** "Of course. I can help you. Could you please tell me what
-you need assistance with---for example, tracking your order, cancelling
-it, or reporting a product issue? Please do not share passwords, OTPs,
-or full payment details."
-## Output:
-## Result:
+**Chatbot:** "I'm happy to help you. Could you please explain your problem? Is it related to assignments, examinations, attendance, or subjects? I will guide you accordingly."
+
+## Analysis
+
+---| Evaluation Criteria | Observation |
+|---|---|
+| Relevance | Responses match student questions. |
+| Clarity | Answers use simple language. |
+| Tone | Chatbot communicates politely. |
+| Structure | Information is organised clearly. |
+| Accuracy | Avoids unverified academic details. |
+| Personalisation | Asks for student details when needed. |
+| Escalation | Refers complex issues to college staff. |
+
+Different prompting techniques help the student assistance chatbot perform different tasks. Role-based prompting defines its behaviour, zero-shot prompting answers direct questions, few-shot prompting follows examples, contextual prompting improves understanding, tabular prompting organises information, and step-by-step prompting provides systematic guidance.
+
+## Result
+Thus, an AI-powered Student Assistance Chatbot was designed using diverse prompt engineering techniques. It successfully demonstrated how to handle student enquiries related to examinations, attendance, assignments, and courses. The experiment shows that effective prompting improves response accuracy, clarity, and student satisfaction while providing reliable academic support.
+
